@@ -42,7 +42,7 @@ function App() {
 
 
 // return() 안에는 병렬로 태그 2개 이상 기입 금지
-// <div></div><div></div>처럼
+// <div></div><div></div>처럼 된 거
   );
 }
 
